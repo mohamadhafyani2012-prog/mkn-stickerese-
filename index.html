@@ -1,0 +1,89 @@
+<!-- HTML FILE: index.html -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MKN Stickerese — احجز طلبك الآن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container">
+      <h1>MKN Stickerese</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عن الخدمة</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / MAIN SECTION -->
+  <main id="home" class="container">
+    <section class="hero">
+      <h2>أفضل طريقة للحصول على الملصقات المميزة!</h2>
+      <p>اختر ما تحبه واطلبه بسهولة — تواصل سريع وآمن.</p>
+      <img src="https://via.placeholder.com/400x200?text=Sticker+Image" alt="ملصقات" class="hero-img">
+    </section>
+
+    <!-- ABOUT / INFO SECTION -->
+    <section id="about" class="info">
+      <h2>عن الخدمة</h2>
+      <p>
+        نقدم أفضل الملصقات المميزة حسب طلبك مع توصيل سريع وآمن.  
+        فقط أدخل اسمك ورقم هاتفك وسيتم التواصل معك مباشرة.
+      </p>
+      <ul>
+        <li>ملصقات عالية الجودة</li>
+        <li>اختيار حسب ذوقك</li>
+        <li>تواصل سريع وموثوق</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT / FORM SECTION -->
+    <section id="contact" class="card">
+      <h2>احجز طلبك الآن — تواصل بسيط وسريع</h2>
+      <p class="lead">ضع اسمك لنبدأ — بعد الإرسال ستظهر خانة رقم الهاتف لإكمال التواصل مع المشتري.</p>
+
+      <form id="stepForm" autocomplete="off">
+        <!-- STEP 1: NAME -->
+        <fieldset id="step1">
+          <div class="row">
+            <div>
+              <label for="firstName">الاسم الشخصي</label>
+              <input id="firstName" name="firstName" type="text" placeholder="مثال: محمد" required>
+            </div>
+            <div>
+              <label for="lastName">الاسم العائلي</label>
+              <input id="lastName" name="lastName" type="text" placeholder="مثال: علي" required>
+            </div>
+          </div>
+          <button type="submit" id="nextBtn">إرسال الاسم</button>
+          <div class="muted">بعد إرسال الاسم سنطلب رقم الهاتف لإرسال تفاصيل الطلب.</div>
+        </fieldset>
+
+        <!-- STEP 2: PHONE -->
+        <fieldset id="step2" class="hidden">
+          <label for="phone">رقم الهاتف (مثال: 06xxxxxxxx)</label>
+          <input id="phone" name="phone" type="tel" placeholder="06xxxxxxxx" required>
+          <button type="button" id="sendBtn">إرسال المعلومات</button>
+          <div class="muted">ستصلني معلومات المشتري وسأتواصل معه قريبًا.</div>
+        </fieldset>
+      </form>
+
+      <div id="message" class="hidden success" role="status"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 MKN Stickerese — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
